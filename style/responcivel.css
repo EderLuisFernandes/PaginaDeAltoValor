@@ -1,0 +1,1384 @@
+                  @media screen and (max-width:1517.78px){
+                   .conteudo1{
+                        height: 21%;
+                    }
+   
+                  }
+                @media screen and (max-width:1166px){
+                    .conteudo1{
+                        height: 29%;
+                    }
+                    .conteudo1 h2 {
+                        width: 92%;
+      }   
+                }
+
+                  @media screen and (max-width:912px){
+                    .conteudo1 h2 {
+                        width: 92%;
+      }   
+                }
+
+                @media screen and (max-width:887px){
+                    .conteudo41 img {
+                         bottom: -2113px;
+}
+                    }
+                @media screen and (max-width:840px){
+                   .conteudo11 {
+                    justify-content: start;
+                        padding: 0 0 0 59px;
+                        }
+                    .conteudo41 img{
+                                right: 37px;
+                    }
+                        .conteudo41 img {
+        right: 37px;
+        bottom: -2304px;
+    }
+                }
+
+                @media screen and (max-width:787px){
+                   .conteudo11 {
+                        justify-content: start;
+                        padding: 0 0 0 47px;
+                        }
+                }
+
+                @media screen and (max-width:774px){
+                   .conteudo11 {
+                        justify-content: start;
+                        padding: 0 0 0 37px;
+                        }
+                }
+                @media screen and (max-width:768px){
+                    .conteudo1{
+                        height: 18%;
+                    
+                }
+                .conteudo11 {
+                        justify-content: start;
+                        padding: 0 0 0 5px;
+                        }
+            }
+
+               @media screen and (max-width:732px){
+                #section2{
+                    height: 70vh;
+                    display: flex;
+                    align-items: start;
+                    justify-content: center;
+                    
+                }
+                .conteudo11 {
+                 display: flex;
+                 width: 100%;
+                 justify-content: space-between;
+                flex-direction: column;
+                 align-items: center;
+             }#respoImg{
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+             }
+              .conteudo11 img {
+                     bottom:-454px;;
+                 }
+           
+                    
+            }
+                 @media screen and (max-width:640px){
+                   
+                 .conteudo1{
+                   height: 16%;
+                 }
+                 .conteudo1 h2 {
+                        width: 100%;
+                        font-size: 27px;
+                        padding: 0 10px;
+      }   
+                 .espaco {
+                     margin-top: 67px;   
+                    
+                 }
+                 h2{
+                     font-size: 1.7rem;
+                 }
+                 
+                 .carousel-item{
+                    flex: 0 0 75%;
+                 }
+                 .carousel-button.left{
+                    position: absolute;
+                    left: 0;
+                 }
+                 .carousel-button.right{
+                    position: absolute;
+                    right: 0px;
+                 }
+                 .conteudo2_catalogo {
+                     
+                     display: grid;
+                     
+                     grid-template-columns: 1fr 1fr;
+                     padding: 40px;
+                   
+                 }
+                 .ciruclo_icon {
+                   
+                     width: 68px;
+                    
+                     height: 68px;
+                    
+                 }
+                 .ciruclo_icon img {
+                     width: 46px;
+                     height: 51px;
+                     align-items: center;
+                     display: flex;
+                 }
+                 h3 {
+                     font-size: 1.2rem;
+                     
+                 }
+                 .conteudo_icon{
+                    display: flex;
+                    flex-wrap: wrap;
+                    width: 241px;
+                 }
+                 .conteudo_icon p {
+                     width: 161px;
+                     margin-top: 6px;
+                     text-align: center;
+                 }
+                 #section3 {
+                     height: 877px;
+                 }
+                 .exatamente p {
+                     font-size: 1.2rem;
+                 }
+                 #section4 .espaco{
+                     text-align: center;
+                     display: flex;
+                     flex-direction: column;
+                     align-items: center;
+                 }
+                 #section4 .espaco h3{
+                     font-size: 1.5rem;
+                     width: 396px;
+                 }
+                 
+                 .carousel-inner{
+                     width: 321px;
+                     overflow-x: hidden;
+                     display: flex;
+                    
+                 }
+                 
+                 
+                 .carousel-inner img {
+                     min-width: 160px;
+                     border: 2px solid #000;
+                     max-height: 294px;
+                 }
+                 #section41{
+                     display: flex;
+                     height: 366px;
+                     justify-content: center;
+                     flex-direction: column;
+                     align-items: center;
+                 }
+                 .conteudo411 {
+                     max-width: 400px;
+                     height: 264px;
+                     display: flex;
+                     align-items: start;
+                 }
+                 .conteudo411 h2{
+                    margin: 0 auto;
+                 }
+                 .conteudo41 img {
+                    right: 135px;
+                    bottom: -2781px;
+                 }
+                 
+                 .espaco h3{
+                         font-size: 1.6rem;
+                      
+                     }
+                     #section5 {
+                         background-image: linear-gradient(360deg, #000000 0%, #D19218 100%);
+                         width: 100%;
+                         height: 702px;
+                         box-shadow: 0 83px 38px rgba(0, 0, 0);
+                     }
+                     #section5 .espaco h3, #section6 .espaco h3,#section7 .espaco h3{
+                         text-decoration: underline;
+                         font-size: 1.4rem;
+                         margin-bottom: 75px;
+                     }
+                     #section6 .carousel-inner {  
+                         width: 100%;
+                     }
+                     #section6 .carousel{
+                         display: block;
+                     }
+                     #section6 .carousel-inner p {
+                         width: 389px;
+                         margin: 12px auto 4px;
+                     }
+                     
+                     #section8 h3{
+                         font-size: 2.3rem;
+                     }
+                     .valor-curso {
+                         width: 378px;
+                          background: #000; 
+                         padding: 35px;
+                         border-radius: 20px;
+                          border-color: #D19218;
+                         border-style: double;
+                         border-width: 6px 6px 6px 6px;
+                         box-shadow: 0px 0px 19px -1px #C59A3D inset;
+                         text-align: center;
+                     }
+                     .valor-curso img {
+                         width: 315px;
+                         margin-top: 13px;
+                     }
+                     #section8 a {
+                         font-size: 15px;
+                        
+                     }
+                     }
+
+             @media screen and (max-width:600px){
+             .espaco {
+                 margin-top: 67px;   
+                
+             }
+             
+             .conteudo2_catalogo {
+                 
+                 display: grid;
+                 grid-template-columns: repeat( 1fr);
+                 padding: 40px;
+               
+             }
+             .ciruclo_icon {
+               
+                 width: 68px;
+                
+                 height: 68px;
+                
+             }
+             .ciruclo_icon img {
+                 width: 46px;
+                 height: 51px;
+                 align-items: center;
+                 display: flex;
+             }
+             h3 {
+                 font-size: 1.2rem;
+                 
+             }
+             .conteudo_icon p {
+                 width: 161px;
+                 margin-top: 6px;
+                 text-align: center;
+             }
+             #section3 {
+                 height: 877px;
+             }
+             .exatamente p {
+                 font-size: 1.2rem;
+             }
+             #section4 .espaco{
+                 text-align: center;
+                 display: flex;
+                 flex-direction: column;
+                 align-items: center;
+             }
+             #section4 .espaco h3{
+                 font-size: 1.5rem;
+                 width: 396px;
+             }
+             
+             
+             .carousel-inner img {
+                 min-width: 160px;
+                 border: 2px solid #000;
+                 max-height: 294px;
+             }
+             #section41{
+                 display: flex;
+                 height: 297px;
+                 justify-content: center;
+                 flex-direction: column;
+                 align-items: center;
+             }
+             .conteudo41 img {
+                bottom: -2711px;
+    }
+             .conteudo411 {
+                 max-width: 400px;
+                 height: 264px;
+                 display: flex;
+                 align-items: start;
+             }
+             .conteudo411 h2{
+                margin: 0 auto;
+             }
+             
+             
+             
+             .espaco h3{
+                     font-size: 1.6rem;
+                  
+                 }
+                 #section5 {
+                     background-image: linear-gradient(360deg, #000000 0%, #D19218 100%);
+                     width: 100%;
+                     height: 702px;
+                     box-shadow: 0 83px 38px rgba(0, 0, 0);
+                 }
+                 #section5 .espaco h3, #section6 .espaco h3,#section7 .espaco h3{
+                     text-decoration: underline;
+                     font-size: 1.4rem;
+                     margin-bottom: 75px;
+                 }
+                 #section6 .carousel-inner {  
+                     width: 100%;
+                 }
+                 #section6 .carousel{
+                     display: block;
+                 }
+                 #section6 .carousel-inner p {
+                     width: 389px;
+                     margin: 12px auto 4px;
+                 }
+                 
+                 #section8 h3{
+                     font-size: 2.3rem;
+                 }
+                 .valor-curso {
+                     width: 378px;
+                      background: #000; 
+                     padding: 35px;
+                     border-radius: 20px;
+                      border-color: #D19218;
+                     border-style: double;
+                     border-width: 6px 6px 6px 6px;
+                     box-shadow: 0px 0px 19px -1px #C59A3D inset;
+                     text-align: center;
+                 }
+                 .valor-curso img {
+                     width: 315px;
+                     margin-top: 13px;
+                 }
+                 #section8 a {
+                     font-size: 15px;
+                    
+                 }
+                 }
+
+                 @media screen and (max-width:575px){   
+    .conteudo41 img {
+        right: 90px;
+        bottom: -2775px;
+    }
+                 }
+        @media screen and (max-width:580px){
+            
+         
+       
+         .espaco {
+             margin-top: 67px;   
+            
+         }
+         
+         .conteudo2_catalogo {
+             
+             display: grid;
+             
+             grid-template-columns: 1fr 1fr;
+             padding: 40px;
+           
+         }
+         .ciruclo_icon {
+           
+             width: 68px;
+            
+             height: 68px;
+            
+         }
+         .ciruclo_icon img {
+             width: 46px;
+             height: 51px;
+             align-items: center;
+             display: flex;
+         }
+         h3 {
+             font-size: 1.2rem;
+             
+         }
+         .conteudo_icon p {
+             width: 161px;
+             margin-top: 6px;
+             text-align: center;
+         }
+         #section3 {
+             height: 877px;
+         }
+         .exatamente p {
+             font-size: 1.2rem;
+         }
+         #section4 .espaco{
+             text-align: center;
+             display: flex;
+             flex-direction: column;
+             align-items: center;
+         }
+         #section4 .espaco h3{
+             font-size: 1.5rem;
+             width: 396px;
+         }
+         
+         .carousel-inner{
+             width: 321px;
+             overflow-x: hidden;
+             display: flex;
+            
+         }
+         
+         
+         .carousel-inner img {
+             min-width: 160px;
+             border: 2px solid #000;
+             max-height: 294px;
+         }
+         #section41{
+             display: flex;
+             height: 366px;
+             justify-content: center;
+             flex-direction: column;
+             align-items: center;
+         }
+         .conteudo411 {
+             max-width: 400px;
+             height: 264px;
+             display: flex;
+             align-items: start;
+         }
+         .conteudo411 h2{
+            margin: 0 auto;
+         }
+         
+         
+         .espaco h3{
+                 font-size: 1.6rem;
+              
+             }
+             #section5 {
+                 background-image: linear-gradient(360deg, #000000 0%, #D19218 100%);
+                 width: 100%;
+                 height: 702px;
+                 box-shadow: 0 83px 38px rgba(0, 0, 0);
+             }
+             #section5 .espaco h3, #section6 .espaco h3,#section7 .espaco h3{
+                 text-decoration: underline;
+                 font-size: 1.4rem;
+                 margin-bottom: 75px;
+             }
+             #section6 .carousel-inner {  
+                 width: 100%;
+             }
+             #section6 .carousel{
+                 display: block;
+             }
+             #section6 .carousel-inner p {
+                 width: 389px;
+                 margin: 12px auto 4px;
+             }
+             
+             #section8 h3{
+                 font-size: 2.3rem;
+             }
+             .valor-curso {
+                 width: 378px;
+                  background: #000; 
+                 padding: 35px;
+                 border-radius: 20px;
+                  border-color: #D19218;
+                 border-style: double;
+                 border-width: 6px 6px 6px 6px;
+                 box-shadow: 0px 0px 19px -1px #C59A3D inset;
+                 text-align: center;
+             }
+             .valor-curso img {
+                 width: 315px;
+                 margin-top: 13px;
+             }
+             #section8 a {
+                 font-size: 15px;
+                
+             }
+             }
+     @media screen and (max-width:540px){
+         
+    .conteudo1 h2{        font-size: 25px;
+    }
+     .espaco {
+         margin-top: 67px;   
+        
+     }
+     .conteudo2_catalogo {
+         
+         display: grid;
+         
+         grid-template-columns: 1fr 1fr;
+         padding: 40px;
+       
+     }
+     .ciruclo_icon {
+       
+         width: 68px;
+        
+         height: 68px;
+        
+     }
+     .ciruclo_icon img {
+         width: 46px;
+         height: 51px;
+         align-items: center;
+         display: flex;
+     }
+     h3 {
+         font-size: 1.2rem;
+         
+     }
+     .conteudo_icon p {
+         width: 161px;
+         margin-top: 6px;
+         text-align: center;
+     }
+     #section3 {
+         height: 877px;
+     }
+     .exatamente p {
+         font-size: 1.2rem;
+     }
+     #section4 .espaco{
+         text-align: center;
+         display: flex;
+         flex-direction: column;
+         align-items: center;
+     }
+     #section4 .espaco h3{
+         font-size: 1.5rem;
+         width: 396px;
+     }
+     
+     .carousel-inner{
+         width: 321px;
+         overflow-x: hidden;
+         display: flex;
+        
+     }
+     
+     
+     .carousel-inner img {
+         min-width: 160px;
+         border: 2px solid #000;
+         max-height: 294px;
+     }
+     #section41{
+         display: flex;
+         height: 366px;
+         justify-content: center;
+         flex-direction: column;
+         align-items: center;
+     }
+         .conteudo41 img {
+        right: 80px;
+    }
+     .conteudo411 {
+         max-width: 400px;
+         height: 264px;
+         display: flex;
+         align-items: start;
+     }
+     .conteudo411 h2{
+        margin: 0 auto;
+     }
+     
+     .espaco h3{
+             font-size: 1.6rem;
+          
+         }
+         #section5 {
+             background-image: linear-gradient(360deg, #000000 0%, #D19218 100%);
+             width: 100%;
+             height: 702px;
+             box-shadow: 0 83px 38px rgba(0, 0, 0);
+         }
+         #section5 .espaco h3, #section6 .espaco h3,#section7 .espaco h3{
+             text-decoration: underline;
+             font-size: 1.4rem;
+             margin-bottom: 75px;
+         }
+         #section6 .carousel-inner {  
+             width: 100%;
+         }
+         #section6 .carousel{
+             display: block;
+         }
+         #section6 .carousel-inner p {
+             width: 389px;
+             margin: 12px auto 4px;
+         }
+         
+         #section8 h3{
+             font-size: 2.3rem;
+         }
+         .valor-curso {
+             width: 378px;
+              background: #000; 
+             padding: 35px;
+             border-radius: 20px;
+              border-color: #D19218;
+             border-style: double;
+             border-width: 6px 6px 6px 6px;
+             box-shadow: 0px 0px 19px -1px #C59A3D inset;
+             text-align: center;
+         }
+         .valor-curso img {
+             width: 315px;
+             margin-top: 13px;
+         }
+         #section8 a {
+             font-size: 15px;
+            
+         }
+         }
+
+@media screen and (max-width:500px){
+    
+ .conteudo1{
+            height: 18%
+    }
+    .conteudo1 h2{
+        font-size: 22px;
+    }
+
+      h2 {
+        font-size: 1.5rem;
+       }  
+           .conteudo_icon {
+        width: 208px;
+    }
+ .espaco {
+     margin-top: 67px;   
+    
+ }
+ .conteudo2_catalogo {
+     
+     display: grid;
+     
+     grid-template-columns: 1fr 1fr;
+     padding: 40px;
+   
+ }
+ .ciruclo_icon {
+   
+     width: 68px;
+    
+     height: 68px;
+    
+ }
+ .ciruclo_icon img {
+     width: 46px;
+     height: 51px;
+     align-items: center;
+     display: flex;
+ }
+ h3 {
+     font-size: 1.2rem;
+     
+ }
+ .conteudo_icon p {
+     width: 161px;
+     margin-top: 6px;
+     text-align: center;
+ }
+ #section3 {
+     height: 877px;
+ }
+ .exatamente p {
+     font-size: 1.2rem;
+ }
+ #section4 .espaco{
+     text-align: center;
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+ }
+ #section4 .espaco h3{
+     font-size: 1.5rem;
+     width: 396px;
+ }
+ 
+ .carousel-inner{
+     width: 321px;
+     overflow-x: hidden;
+     display: flex;
+    
+ }
+ 
+ 
+ .carousel-inner img {
+     min-width: 160px;
+     border: 2px solid #000;
+     max-height: 294px;
+ }
+ #section41{
+     display: flex;
+     height: 366px;
+     justify-content: center;
+     flex-direction: column;
+     align-items: center;
+ }
+ .conteudo411 {
+     max-width: 400px;
+     height: 264px;
+     display: flex;
+     align-items: start;
+ }
+ .conteudo411 h2{
+    margin: 0 auto;
+ }
+ 
+ 
+ .espaco h3{
+         font-size: 1.6rem;
+      
+     }
+     #section5 {
+         background-image: linear-gradient(360deg, #000000 0%, #D19218 100%);
+         width: 100%;
+         height: 702px;
+         box-shadow: 0 83px 38px rgba(0, 0, 0);
+     }
+     #section5 .espaco h3, #section6 .espaco h3,#section7 .espaco h3{
+         text-decoration: underline;
+         font-size: 1.4rem;
+         margin-bottom: 75px;
+     }
+     #section6 .carousel-inner {  
+         width: 100%;
+     }
+     #section6 .carousel{
+         display: block;
+     }
+     #section6 .carousel-inner p {
+         width: 389px;
+         margin: 12px auto 4px;
+     }
+    
+     #section8 h3{
+         font-size: 2.3rem;
+     }
+     .valor-curso {
+         width: 378px;
+          background: #000; 
+         padding: 35px;
+         border-radius: 20px;
+          border-color: #D19218;
+         border-style: double;
+         border-width: 6px 6px 6px 6px;
+         box-shadow: 0px 0px 19px -1px #C59A3D inset;
+         text-align: center;
+     }
+     .valor-curso img {
+         width: 315px;
+         margin-top: 13px;
+     }
+     #section8 a {
+         font-size: 15px;
+        
+     }
+     footer{
+        flex-direction: column;
+     }
+     }
+
+
+
+@media screen and (max-width:440px){
+ 
+.video iframe {
+    width: 373px;
+    height: 226px;
+}
+h2{
+        font-size: 1.2rem;
+    }
+.espaco {
+    margin-top: 67px;   
+   
+}
+.conteudo2_catalogo {
+    
+    display: grid;
+    
+    grid-template-columns: 1fr 1fr;
+    padding: 17px;
+  
+}
+.ciruclo_icon {
+  
+    width: 68px;
+   
+    height: 68px;
+   
+}
+.ciruclo_icon img {
+    width: 46px;
+    height: 51px;
+    align-items: center;
+    display: flex;
+}
+h3 {
+    font-size: 1.2rem;
+    
+}
+.conteudo_icon p {
+    width: 161px;
+    margin-top: 6px;
+    text-align: center;
+}
+#section3 {
+    height: 877px;
+}
+.exatamente p {
+    font-size: 1.2rem;
+}
+#section4 .espaco{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#section4 .espaco h3{
+    font-size: 1.5rem;
+    width: 396px;
+}
+
+.carousel-inner{
+    width: 321px;
+    overflow-x: hidden;
+    display: flex;
+   
+}
+
+
+.carousel-inner img {
+    min-width: 160px;
+    border: 2px solid #000;
+    max-height: 294px;
+}
+#section41{
+    display: flex;
+    height: 366px;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.conteudo411 {
+    max-width: 400px;
+    height: 264px;
+    display: flex;
+    align-items: start;
+}
+    .conteudo41 img {
+        right: 20px;
+    }
+
+
+.espaco h3{
+        font-size: 1.6rem;
+     
+    }
+    #section5 {
+        background-image: linear-gradient(360deg, #000000 0%, #D19218 100%);
+        width: 100%;
+        height: 702px;
+        box-shadow: 0 83px 38px rgba(0, 0, 0);
+    }
+    #section5 .espaco h3, #section6 .espaco h3,#section7 .espaco h3{
+        text-decoration: underline;
+        font-size: 1.4rem;
+        margin-bottom: 75px;
+    }
+    #section6 .carousel-inner {  
+        width: 100%;
+    }
+    #section6 .carousel{
+        display: block;
+    }
+    #section6 .carousel-inner p {
+        width: 389px;
+        margin: 12px auto 4px;
+    }
+   
+    #section8 h3{
+        font-size: 2.3rem;
+    }
+    .valor-curso {
+        width: 378px;
+         background: #000; 
+        padding: 35px;
+        border-radius: 20px;
+         border-color: #D19218;
+        border-style: double;
+        border-width: 6px 6px 6px 6px;
+        box-shadow: 0px 0px 19px -1px #C59A3D inset;
+        text-align: center;
+    }
+    .valor-curso img {
+        width: 315px;
+        margin-top: 13px;
+    }
+    #section8 a {
+        font-size: 15px;
+       
+    }
+    }
+    @media screen and (max-width:420px){
+        
+    .conteudo_icon {
+        width: 194px;
+    }
+     .espaco {
+         margin-top: 67px;   
+        
+     }
+     .conteudo2_catalogo {
+         
+         display: grid;
+         
+         grid-template-columns: 1fr 1fr;
+         padding: 40px;
+       
+     }
+     
+     .ciruclo_icon img {
+         width: 46px;
+         height: 51px;
+         align-items: center;
+         display: flex;
+     }
+     h3 {
+         font-size: 1.2rem;
+         
+     }
+     #section3 {
+         height: 877px;
+     }
+     .exatamente p {
+         font-size: 1.2rem;
+     }
+     #section4 .espaco{
+         text-align: center;
+         display: flex;
+         flex-direction: column;
+         align-items: center;
+     }
+     #section4 .espaco h3{
+         font-size: 1.5rem;
+         width: 396px;
+     }
+     
+     .carousel-inner{
+         width: 321px;
+         overflow-x: hidden;
+         display: flex;
+        
+     }
+     
+     
+     .carousel-inner img {
+         min-width: 160px;
+         border: 2px solid #000;
+         max-height: 294px;
+     }
+     #section41{
+         display: flex;
+         height: 366px;
+         justify-content: center;
+         flex-direction: column;
+         align-items: center;
+     }
+     .conteudo411 {
+         max-width: 400px;
+         height: 264px;
+         display: flex;
+         align-items: start;
+     }
+     
+     
+     .espaco h3{
+             font-size: 1.6rem;
+          
+         }
+         #section5 {
+             background-image: linear-gradient(360deg, #000000 0%, #D19218 100%);
+             width: 100%;
+             height: 702px;
+             box-shadow: 0 83px 38px rgba(0, 0, 0);
+         }
+         #section5 .espaco h3, #section6 .espaco h3,#section7 .espaco h3{
+             text-decoration: underline;
+             font-size: 1.4rem;
+             margin-bottom: 75px;
+         }
+         #section6 .carousel-inner {  
+             width: 100%;
+         }
+         #section6 .carousel{
+             display: block;
+         }
+         #section6 .carousel-inner p {
+             width: 389px;
+             margin: 12px auto 4px;
+         }
+        
+         #section8 h3{
+             font-size: 2.3rem;
+         }
+         .valor-curso {
+             width: 378px;
+              background: #000; 
+             padding: 35px;
+             border-radius: 20px;
+              border-color: #D19218;
+             border-style: double;
+             border-width: 6px 6px 6px 6px;
+             box-shadow: 0px 0px 19px -1px #C59A3D inset;
+             text-align: center;
+         }
+         .valor-curso img {
+             width: 315px;
+             margin-top: 13px;
+         }
+         #section8 a {
+             font-size: 15px;
+            
+         }
+         }
+
+    @media screen and (max-width:414px){
+        
+     
+     .espaco {
+         margin-top: 67px;   
+        
+     }
+     .conteudo2_catalogo {
+         
+         display: grid;
+         
+         grid-template-columns: 1fr 1fr;
+         padding: 40px;
+       
+     }
+     .ciruclo_icon {
+       
+        width: 54px;
+        height: 54px;
+        
+     }
+     .ciruclo_icon img {
+        width: 37px;
+        height: 40px;
+        align-items: center;
+        display: flex;
+     }
+     h3 {
+         font-size: 1.2rem;
+         
+     }
+     .conteudo_icon p {
+        width: 162px;
+        padding: 0 10px;
+        margin-top: 6px;
+        text-align: center;
+     }
+     #section3 {
+         height: 877px;
+     }
+     .exatamente p {
+         font-size: 1.2rem;
+     }
+     #section4 .espaco{
+         text-align: center;
+         display: flex;
+         flex-direction: column;
+         align-items: center;
+     }
+     #section4 .espaco h3{
+         font-size: 1.5rem;
+         width: 396px;
+     }
+     
+     .carousel-inner{
+         width: 321px;
+         overflow-x: hidden;
+         display: flex;
+        
+     }
+     
+     
+     .carousel-inner img {
+         min-width: 160px;
+         border: 2px solid #000;
+         max-height: 294px;
+     }
+     #section41{
+         display: flex;
+         height: 366px;
+         justify-content: center;
+         flex-direction: column;
+         align-items: center;
+     }
+     .conteudo411 {
+         max-width: 400px;
+         height: 264px;
+         display: flex;
+         align-items: start;
+     }
+     
+     
+     .espaco h3{
+             font-size: 1.1rem;
+          
+         }
+         #section5 {
+             background-image: linear-gradient(360deg, #000000 0%, #D19218 100%);
+             width: 100%;
+             height: 702px;
+             box-shadow: 0 83px 38px rgba(0, 0, 0);
+         }
+         #section5 .espaco h3, #section6 .espaco h3,#section7 .espaco h3{
+             text-decoration: underline;
+             font-size: 1.4rem;
+             margin-bottom: 75px;
+         }
+         #section6 .carousel-inner {  
+             width: 100%;
+         }
+         #section6 .carousel{
+             display: block;
+         }
+         #section6 .carousel-inner p {
+             width: 389px;
+             margin: 12px auto 4px;
+         }
+         
+         #section8 h3{
+             font-size: 2.3rem;
+         }
+         .valor-curso {
+             width: 378px;
+              background: #000; 
+             padding: 35px;
+             border-radius: 20px;
+              border-color: #D19218;
+             border-style: double;
+             border-width: 6px 6px 6px 6px;
+             box-shadow: 0px 0px 19px -1px #C59A3D inset;
+             text-align: center;
+         }
+         .valor-curso img {
+             width: 315px;
+             margin-top: 13px;
+         }
+         #section8 a {
+             font-size: 15px;
+            
+         }
+         }
+
+         @media screen and (max-width:398px){
+           
+         .conteudo1{
+            width: 100%;
+            height: 19%;
+            display: flex;
+            flex-direction: column;
+         }
+         .video iframe {
+        width: 370px;
+        height: 226px;
+    }
+    .conteudo1 h2 {
+        font-size: 24px;
+        
+    }
+       
+         .video img{
+            width: 334px;
+         }
+         .espaco {
+             margin-top: 67px;   
+            
+         }
+         .conteudo2_catalogo {
+             
+             display: grid;
+             
+             grid-template-columns: 1fr 1fr;
+             padding: 40px;
+           
+         }
+         .ciruclo_icon {
+           
+            width: 54px;
+            height: 54px;
+            
+         }
+         .ciruclo_icon img {
+             width: 46px;
+             height: 51px;
+             align-items: center;
+             display: flex;
+         }
+         h3 {
+             font-size: 1.2rem;
+             
+         }
+         .conteudo_icon p {
+            width: 162px;
+            padding: 0 10px;
+            margin-top: 6px;
+            text-align: center;
+         }
+         #section3 {
+             height: 877px;
+         }
+         .exatamente p {
+             font-size: 1.2rem;
+         }
+         #section4 .espaco{
+             text-align: center;
+             display: flex;
+             flex-direction: column;
+             align-items: center;
+         }
+         #section4 .espaco h3{
+             font-size: 1.5rem;
+             width: 396px;
+         }
+         
+         .carousel-inner{
+             width: 321px;
+             overflow-x: hidden;
+             display: flex;
+            
+         }
+         
+         
+         .carousel-inner img {
+             min-width: 160px;
+             border: 2px solid #000;
+             max-height: 294px;
+         }
+         #section41{
+             display: flex;
+             height: 366px;
+             justify-content: center;
+             flex-direction: column;
+             align-items: center;
+         }
+         .conteudo411 {
+             max-width: 400px;
+             height: 264px;
+             display: flex;
+             align-items: start;
+         }
+         
+         
+         .espaco h3{
+            font-size: 1.3rem;            
+              
+             }
+             #section5 {
+                 background-image: linear-gradient(360deg, #000000 0%, #D19218 100%);
+                 width: 100%;
+                 height: 702px;
+                 box-shadow: 0 83px 38px rgba(0, 0, 0);
+             }
+             #section5 .espaco h3, #section6 .espaco h3,#section7 .espaco h3{
+                 text-decoration: underline;
+                 font-size: 1.4rem;
+                 margin-bottom: 75px;
+             }
+             #section6 .carousel-inner {  
+                 width: 100%;
+             }
+             #section6 .carousel{
+                 display: block;
+             }
+             #section6 .carousel-inner p {
+                 width: 389px;
+                 margin: 12px auto 4px;
+             }
+                         #section8 h3{
+                 font-size: 2.3rem;
+             }
+             .valor-curso {
+                 width: 378px;
+                  background: #000; 
+                 padding: 35px;
+                 border-radius: 20px;
+                  border-color: #D19218;
+                 border-style: double;
+                 border-width: 6px 6px 6px 6px;
+                 box-shadow: 0px 0px 19px -1px #C59A3D inset;
+                 text-align: center;
+             }
+             .valor-curso img {
+                 width: 315px;
+                 margin-top: 13px;
+             }
+             #section8 a {
+                 font-size: 15px;
+                
+             }
+             }
+  @media screen and (max-width:360px){
+        .video iframe {
+        width: 341px;
+        height: 196px;
+    }
+    .conteudo111 {
+      width: 100%;
+    }
+
+.conteudo111 h2 {
+    font-size: 3.2em;
+}
+    .conteudo11 img {
+        bottom: -440px;
+        height: 220px;
+    }
+    .conteudo41 img {
+        right: 0;
+    }
+
+  }
+     
+     
+     
+
+

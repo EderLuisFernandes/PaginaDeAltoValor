@@ -1,0 +1,451 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    color: #fff;
+    outline: 0;
+
+
+}
+body{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+#section1{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-image: url("../Img/bg.png") ;
+   
+}
+.conteudo1{
+    width: 100%;
+        height: 30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  
+}
+#section1 .logo{
+    width: 174px;
+}
+.conteudo1 h2{
+    width: 50%;
+    font-size: 32px;
+    text-align: center;
+}
+.video{
+    width: 100%;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+}
+.video iframe{
+        width: 436px;
+    height: 232px;
+   margin-bottom: 9px;
+   
+    
+}
+.video h5 {
+    margin-top: 3px;
+    text-align: center;
+}
+.link{
+    text-shadow: 0px 2px 4px rgba(0, 0, 0, 0.9607843137254902);
+    border: none;
+    background-color: #D19218;
+   border-radius: 39px;    
+   padding: 15px 30px;
+   box-shadow: 0px 2px 10px 2px #D19218;
+   cursor: pointer;
+   margin-bottom: 6px;
+  
+}
+.link:hover{
+   transform: scale(1.1);
+   transition: 0.4s all ease-in-out;
+}
+    #section2{
+        width: 100%;
+        
+        background-color: black;
+        height: 32%;
+    }
+    .conteudo11{
+        display: flex;
+        justify-content: center;
+        width: 73%;
+        align-items: center;
+    }
+    .conteudo11 img{
+        max-width: 400px;
+        height: 250px;
+        position: absolute;
+        bottom: -250px;
+    }
+    .conteudo111{
+        width: 372px;
+    }
+    .conteudo111 p{
+        font-size: 1.5rem;
+        text-align: center;
+    }
+    .conteudo111 h2{
+        font-size: 4.2em;
+    }
+
+    .circulo_icon img{
+    width:  50px;
+    }
+
+#section3{
+   height: 100%;
+   width: 100%;
+   background-color: #D19218;
+  
+  
+}
+h2{
+    text-align: center;
+    font-size: 2.5rem;
+}
+.espaco{
+    margin-top: 50px;
+}
+.conteudo2_catalogo{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    gap: 9px;
+    padding: 40px;
+    justify-content: center;
+     flex-wrap: wrap;
+}
+.conteudo_icon{
+    background-color: #000;;
+  border-radius: 20px;
+  width: 290px;
+  height: 287px;
+  display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 9px;
+
+}
+.conteudo_icon p{
+    width: 263px;
+    margin-top: 6px;
+    text-align: center;
+}
+.espaco h3{
+    margin-top: 6px;
+
+}
+h3{
+    font-size: 1.9rem;
+    text-align: center
+
+}
+.ciruclo_icon{
+    border-radius: 50%;
+    border: 1px solid;
+  width: 100px;
+  background: #D19218;
+   height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.ciruclo_icon img{
+    width: 60px;
+    height: 60px;
+    align-items: center;
+    display: flex;
+}
+.exatamente{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+.exatamente p {
+    font-size: 1.4rem;
+}
+
+.exatamente a {
+    font-family: "Poppins", Sans-serif;
+    text-decoration: none;
+    font-weight: 900;
+    text-shadow: 0px 0px 10px rgba(0, 0, 0, 0.3);
+    color: #000000;
+    background-color: #FFFFFF;
+    border-radius: 50px 50px 50px 50px;
+    box-shadow: 0px 0px 10px 0px #000000;
+    padding: 10px 49px;
+    margin-bottom: 12px;
+}
+.exatamente a:hover{
+    animation: pulse .2s infinite;
+}
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.2);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+/*  */
+
+#section4{
+  background-color: #000;
+}
+.carousel{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    gap: 5px ;
+    margin-top: 15px;
+    margin-bottom: 35px;
+}
+.carousel-inner{
+    display: flex;
+    transition: transform 0.5s ease;
+}
+.carousel-item {
+    flex: 0 0 25%; /* 4 por vez no desktop */
+    padding: 5px;
+}
+.carousel-inner img {
+      width: 224px;
+    height: 294px;
+    display: block;
+}
+.carousel-button {
+    background-color: transparent;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    z-index: 2;
+    height: 280px;
+}
+.carousel-button:hover {
+    color: rgba(201, 209, 132, 0.1);
+}
+.setalow{
+ width: 100%;
+ display: flex;
+ justify-content: center;
+ padding-top: 20px;
+ padding-bottom: 10px;
+
+
+}
+.setalow i{
+    font-size: 75px;
+    color: #D19218;
+ border-radius: 20px;
+    filter: drop-shadow(0px 0px 10px #c5b9a0);
+    cursor: pointer;
+}
+#section41{
+    width: 100%;
+    
+    background-color: #D19218;
+   
+}
+.conteudo41{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 73%;
+}
+.conteudo411{
+    max-width: 400px;
+    height: 250px;
+    display: flex;
+    align-items: center;
+}
+.conteudo41 img{
+    max-width: 400px;
+    height: 250px;
+    position: absolute;
+    bottom: -2011px;
+  
+}
+
+.conteudo411{
+    width: 372px;
+}
+.conteudo411 p{
+    font-size: 1.5rem;
+    text-align: center;
+}
+.conteudo411 h2{
+    font-size:1.7em;
+    width: 304px;
+}
+#section5{
+ background-image: linear-gradient(360deg, #000000 0%, #D19218 100%); 
+    width: 100%;
+    height: 100vh;
+    box-shadow: 0 83px 38px rgba(0, 0, 0);
+}
+#section5 .espaco h3, #section6 .espaco h3,#section7 .espaco h3 {
+    text-decoration: underline;
+     font-size: 3.4rem;
+      margin-bottom: 75px;
+}
+
+#section6{
+    background-image: linear-gradient(360deg, #000000 0%, #000 100%);
+    box-shadow: 0px 10px 10px #000;
+}
+
+#section6 .carousel-inner{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#section6 .carousel-inner img {
+    border: 2px solid #000;
+    height: 294px;
+    width: 302px;
+}
+#section6 .carousel-inner h4{
+    width: 422px;
+    font-size: 1.7rem;
+    text-align: center;
+}
+#section6 .carousel-inner p {
+    width: 420px;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 34px;
+}
+#section7{
+    height: 100%;
+    display: flex; 
+    position: relative;
+    justify-content: center;
+    flex-direction: column;
+    background-image: linear-gradient(360deg, #D19218 0%, #000 100%);
+ 
+}
+#section7 .celular-pai{
+    display: flex;  
+    justify-content: center;
+   
+}
+#section7 img{
+       height: 80%;
+       display: flex;
+       transform: scale(1.5);
+       object-fit: cover;
+}
+.setalowMentor{
+    width: 100%;
+ display: flex;
+ justify-content: center;
+ position: absolute;
+ bottom: 0;
+
+}
+.setalowMentor i{
+    font-size: 55px;
+    color: #070707;
+    cursor: pointer;
+}
+
+#section8{
+    display: flex;
+     justify-content: center; 
+     flex-direction: column; 
+     background-image: linear-gradient(360deg, #000 0%, #D19218 100%);
+}
+#section8 h3{
+     font-size: 3.4rem;
+      margin-top: 75px;
+}
+#section8 .espaco{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.valor-curso{
+    width: 563px;
+    background: #000;
+    padding: 35px;
+    border-radius: 20px;
+    border-color: #D19128;
+    border-style: double;
+    border-width: 6px 6px 6px 6px;
+    box-shadow: 0px 0px 19px -1px #C59A3D inset;
+    text-align: center;
+}
+#section8 a {
+    text-decoration: none;
+    font-family: "Montserrat", Sans-serif;
+    font-size: 22px;
+    padding: 4px 15px;
+    font-weight: 800;
+    text-shadow: 0px 0px 10px rgba(0, 0, 0, 0.3);
+    color: #C59A3D;
+    background-color: #FFFFFF;
+    border-radius: 10px ;
+     cursor: pointer;
+    box-shadow: 0px 0px 10px 0px #FFAE00;
+}
+#section8 a:active{
+    transform: scale(0.98);
+}
+
+.valor-curso img{
+    width: 500px;    
+    margin-top: 13px;
+    margin-bottom: 20px;
+}
+
+
+footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    width: 100%;
+    height: 150px;
+    font-size: 25px;
+  background-image: linear-gradient(180deg, #000 0%, #D19218 100%);
+    color: black;
+}
+
+footer .social-icons{
+    display: flex;
+    gap: 20px;
+}
+footer .social-icons a{
+        text-decoration: none;
+        
+}
+footer .social-icons a i{
+    font-size: 30px;
+  
+}
